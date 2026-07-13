@@ -2,10 +2,9 @@
 
 # Tanmay Kshirsagar
 
-**Java Backend Engineer · AI/ML Developer · Computer Engineering (AI & Analytics)**
+**Software Engineer | AI/ML | Data Analytics | Java • Spring Boot | AWS**
 
-Building enterprise-grade backend systems and AI-powered applications.<br>
-Focused on Spring Boot microservices, REST APIs, and production ML pipelines.
+Building intelligent software by combining AI/ML, Data Analytics, Java Backend Engineering, and Cloud technologies.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/tanmay-kshirsagar-8188042b2/)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)](https://github.com/Tanmayy-k)
@@ -16,10 +15,10 @@ Focused on Spring Boot microservices, REST APIs, and production ML pipelines.
 
 ## What I Build
 
-```
-Java Spring Boot  ──▶  Secure REST APIs, JWT Auth, Role-Based Access Control
-Python / Flask    ──▶  ML Pipelines, NLP Models, Predictive Analytics
-React + Vite      ──▶  Full-Stack AI-Powered Web Applications
+```text
+Python / AI & ML  ──▶  Machine Learning, NLP, Predictive Analytics, LLM Integration
+Java Spring Boot ──▶  Secure REST APIs, JWT Authentication, Role-Based Access Control
+React + Vite      ──▶  Intelligent Full-Stack Web Applications
 ```
 
 ---
@@ -27,36 +26,36 @@ React + Vite      ──▶  Full-Stack AI-Powered Web Applications
 ## Featured Projects
 
 ### 🧠 Nexus Finance — AI-Powered Financial Intelligence Platform
-> React · Flask · Machine Learning · JWT Authentication
+> React · Flask · Machine Learning · SHAP · Gemini API · PostgreSQL
 
-Financial analytics platform with ML-driven insights and secure authentication. Built end-to-end from model training to production deployment with a React frontend.
+AI-powered financial intelligence platform featuring financial scoring, explainable AI, spending forecasting, anomaly detection, interactive analytics dashboards, and a Gemini-powered financial copilot.
 
 **[View Project →](https://github.com/Tanmayy-k/Nexus-Finance-AI)**
 
 ---
 
 ### 🏢 Leave Management System — Enterprise HR Platform
-> Spring Boot · React · PostgreSQL · JWT · RBAC
+> Java · Spring Boot · React · MySQL · JWT · Spring Security
 
-Role-Based Access Control system with JWT-secured REST APIs, multi-role dashboards, and a production-ready Spring Security configuration.
+Production-style full-stack application featuring JWT authentication, role-based access control, secure REST APIs, leave approval workflows, Swagger documentation, and AWS-ready deployment architecture.
 
 **[View Project →](https://github.com/Tanmayy-k/leave-management-system)**
 
 ---
 
 ### 🛰 MODSAC AI HelpBot — Bharatiya Antariksh Hackathon 2025
-> Python · NLP · RAG · Flask
+> Python · NLP · spaCy · Flask
 
-Natural language information retrieval assistant built under hackathon conditions for ISRO's space domain. Implemented retrieval-augmented generation for domain-specific Q&A.
+AI-powered assistant developed during the Bharatiya Antariksh Hackathon to simplify information retrieval from the MOSDAC platform using Natural Language Processing.
 
 **[View Project →](https://github.com/Tanmayy-k/MODSAC-help-bot)**
 
 ---
 
 ### 🚦 Helmet Violation Detection — Computer Vision System
-> Python · TensorFlow · OpenCV · Deep Learning
+> Python · YOLOv5 · OpenCV · Deep Learning
 
-Automated helmet detection system using deep learning and real-time video processing. Designed for traffic enforcement use cases.
+Computer vision system for automated helmet violation detection using deep learning and real-time object detection techniques.
 
 **[View Project →](https://github.com/Tanmayy-k/helmet-violation-detection)**
 
@@ -65,19 +64,24 @@ Automated helmet detection system using deep learning and real-time video proces
 ## Tech Stack
 
 **Languages**
-`Java` `Python` `JavaScript` `SQL` `C++`
 
-**Backend**
-`Spring Boot` `Spring Security` `Flask` `Node.js` `REST APIs` `JWT`
+`Java` `Python` `SQL` `JavaScript` `C++`
 
 **AI / ML**
-`Scikit-Learn` `TensorFlow` `PyTorch` `OpenCV` `Pandas` `NumPy` `NLP` `RAG`
+
+`Scikit-Learn` `XGBoost` `Random Forest` `SHAP` `OpenCV` `TensorFlow` `Pandas` `NumPy` `NLP` `LLM APIs`
+
+**Backend**
+
+`Spring Boot` `Spring Security` `Flask` `REST APIs` `JWT Authentication` `Spring Data JPA`
 
 **Frontend**
+
 `React` `Tailwind CSS` `Vite`
 
-**Data & Cloud**
-`PostgreSQL` `MySQL` `MongoDB` `AWS` `Docker` `Git` `Postman`
+**Cloud & Databases**
+
+`AWS` `PostgreSQL` `MySQL` `MongoDB` `Docker` `Git` `Postman`
 
 ---
 
@@ -92,14 +96,14 @@ Automated helmet detection system using deep learning and real-time video proces
 
 ## Currently
 
-- 🔨 Building: Spring Boot microservices with JWT authentication & RBAC
-- 📖 Learning: System Design · Docker · LLMs & RAG · MLOps
-- 🎯 Seeking: Software Engineering internships (Backend / AI/ML / Full Stack)
+- 🔨 Building: AI-powered full-stack applications and enterprise Java backend systems
+- 📖 Learning: System Design · Docker · LLMs · RAG · MLOps
+- 🎯 Seeking: Software Engineering, AI/ML, and Data Analytics internship opportunities
 - 🏆 Recognition: Bharatiya Antariksh Hackathon 2025 — MODSAC AI HelpBot
 
 ---
 
 <div align="center">
-  <i>Open to internship opportunities — Backend, AI/ML, and Full Stack roles.</i><br>
-  <a href="https://www.linkedin.com/in/tanmay-kshirsagar-8188042b2/">Connect on LinkedIn</a>
+<i>Open to Software Engineering, AI/ML, and Data Analytics internship opportunities.</i><br>
+<a href="https://www.linkedin.com/in/tanmay-kshirsagar-8188042b2/">Let's Connect on LinkedIn</a>
 </div>

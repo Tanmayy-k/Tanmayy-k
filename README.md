@@ -46,11 +46,12 @@ AI-powered financial intelligence platform featuring financial scoring, explaina
 
 ---
 
-### 📊 Netflix Customer Analytics & Subscription Dashboard
+### 📊 Netflix Customer Analytics — Data Analytics Dashboard
 
 > Python · SQL · MySQL · Power BI · DAX
 
-End-to-end data analytics project analyzing customer behavior, revenue, churn, engagement, and retention. Includes data cleaning and feature engineering, SQL analysis using CTEs and window functions, and an interactive multi-page Power BI dashboard with KPIs and synchronized filters.
+End-to-end customer analytics project analyzing subscription behavior, revenue, churn, engagement, and customer retention. Includes data cleaning and feature engineering, SQL-based analysis using CTEs and window functions, and an interactive Power BI dashboard with dynamic KPIs, filters, and business insights.
+
 **[View Project →](https://github.com/Tanmayy-k/Netflix-Customer-Analytics)**
 ---
 

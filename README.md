@@ -51,7 +51,7 @@ AI-powered financial intelligence platform featuring financial scoring, explaina
 > Python · SQL · MySQL · Power BI · DAX
 
 End-to-end data analytics project analyzing customer behavior, revenue, churn, engagement, and retention. Includes data cleaning and feature engineering, SQL analysis using CTEs and window functions, and an interactive multi-page Power BI dashboard with KPIs and synchronized filters.
-
+**[View Project →](https://github.com/Tanmayy-k/Netflix-Customer-Analytics)**
 ---
 
 ### 🏢 Leave Management System — Enterprise HR Platform

@@ -1,36 +1,55 @@
-<div align="center">
+ <div align="center">
 
 # Tanmay Kshirsagar
 
-**Software Engineer | AI/ML | Data Analytics | Java • Spring Boot | AWS**
+**Software Engineer | AI/ML Engineering | Data Analytics |**
 
-Building intelligent software by combining AI/ML, Data Analytics, Java Backend Engineering, and Cloud technologies.
+Building intelligent applications, machine learning solutions, and data-driven systems through software engineering and applied AI.
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat\&logo=linkedin\&logoColor=white)](https://www.linkedin.com/in/tanmay-kshirsagar-8188042b2/)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat\&logo=github\&logoColor=white)](https://github.com/Tanmayy-k)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/tanmay-kshirsagar-8188042b2/)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)](https://github.com/Tanmayy-k)
 
 </div>
 
 ---
 
-## What I Build
+## Core Areas
 
-```text
-Python / AI & ML  ──▶  Machine Learning, NLP, Predictive Analytics, LLM Integration
-Data Analytics     ──▶  SQL, Python, Power BI, Data Visualization, Business Insights
-Java Spring Boot   ──▶  Secure REST APIs, JWT Authentication, Role-Based Access Control
-React + Vite       ──▶  Intelligent Full-Stack Web Applications
-```
+- **Artificial Intelligence & Machine Learning:** Predictive Modeling, Synthetic Data Generation, NLP, Deep Learning, Generative AI.
+- **Data Analytics:** Python, SQL, Exploratory Data Analysis, Data Visualization, Power BI.
+- **Software Engineering:** Python, Java, REST APIs, Full-Stack Application Development.
+- **Generative AI:** LLM Integration, RAG, Explainable AI, AI-powered Applications.
 
 ---
 
 ## Featured Projects
 
-### 🧠 VidyaDhara — AI-Powered Learning & Competency Platform
+### 🧪 TabuLab — Synthetic Tabular Data Generation using CTGAN
 
-> Python · AI/ML · NLP · LLMs · Full-Stack Development
+`Python` `CTGAN` `SDV` `Streamlit` `Synthetic Data Generation`
 
-AI-powered platform designed for **iGOT Karmayogi** that assesses learner competencies and provides personalized learning recommendations. Built as part of the COGNIX team for the Smart India Hackathon ecosystem.
+An interactive synthetic data generation platform built using Conditional Generative Adversarial Networks (CTGAN). TabuLab generates privacy-conscious synthetic tabular datasets while evaluating their statistical fidelity and machine learning utility.
+
+**Key Highlights**
+- Synthetic tabular data generation using CTGAN.
+- Statistical quality evaluation using SDV.
+- Train on Synthetic, Test on Real (TSTR) evaluation.
+- Interactive Streamlit interface for dataset generation and evaluation.
+- Analysis of synthetic data quality and downstream ML performance.
+
+**Evaluation Results:** SDV Quality Score: 65.5% | TSTR Accuracy: 59.8%.
+
+**[View Project →](https://github.com/Tanmayy-k/TabuLab)**
+
+---
+
+### 🧠 VidyaDhara — AI-Powered Competency Assessment Platform
+
+`Python` `FastAPI` `Next.js` `TypeScript` `Google Gemini`
+
+An AI-powered competency assessment platform designed to evaluate learner capabilities and provide personalized learning recommendations. Developed as part of Team COGNIX for the Smart India Hackathon 2026.
+
+🏆 **Achievement:** 1st Place — Internal Smart India Hackathon 2026.
 
 **[View Project →](https://github.com/Tanmayy-k/vidyadhara-ai)**
 
@@ -38,81 +57,76 @@ AI-powered platform designed for **iGOT Karmayogi** that assesses learner compet
 
 ### 💰 Nexus Finance — AI-Powered Financial Intelligence Platform
 
-> React · Flask · Machine Learning · SHAP · Gemini API · PostgreSQL
+`Python` `Machine Learning` `Scikit-learn` `SHAP` `React` `Flask` `Gemini API`
 
-AI-powered financial intelligence platform featuring financial scoring, explainable AI, spending forecasting, anomaly detection, interactive analytics dashboards, and a Gemini-powered financial copilot.
+An intelligent financial analytics platform integrating machine learning, explainable AI, and Generative AI to deliver financial scoring, customer segmentation, spending forecasts, anomaly detection, and personalized financial insights.
+
+**Key Technologies:** Random Forest, K-Means, Isolation Forest, SHAP, Gemini API.
 
 **[View Project →](https://github.com/Tanmayy-k/Nexus-Finance-AI)**
 
 ---
 
-### 📊 Netflix Customer Analytics — Data Analytics Dashboard
+### 📊 Netflix Customer Analytics — Business Intelligence Dashboard
 
-> Python · SQL · MySQL · Power BI · DAX
+`Python` `Pandas` `MySQL` `Power BI` `DAX`
 
-End-to-end customer analytics project analyzing subscription behavior, revenue, churn, engagement, and customer retention. Includes data cleaning and feature engineering, SQL-based analysis using CTEs and window functions, and an interactive Power BI dashboard with dynamic KPIs, filters, and business insights.
+An end-to-end analytics project involving a 50,000-record dataset to explore customer behavior, subscription trends, content distribution, and business performance.
+
+Includes data cleaning, exploratory analysis, SQL-based insights, and a five-page interactive Power BI dashboard.
 
 **[View Project →](https://github.com/Tanmayy-k/Netflix-Customer-Analytics)**
+
 ---
 
-### 🏢 Leave Management System — Enterprise HR Platform
+### 🏢 Leave Management System — Full-Stack Enterprise Application
 
-> Java · Spring Boot · React · MySQL · JWT · Spring Security
+`Java` `Spring Boot` `React` `MySQL` `JWT` `Spring Security`
 
-Production-style full-stack application featuring JWT authentication, role-based access control, secure REST APIs, leave approval workflows, Swagger documentation, and AWS-ready deployment architecture.
+A full-stack HR management application featuring secure authentication, role-based access control, REST APIs, employee leave workflows, and administrative approval functionality.
 
 **[View Project →](https://github.com/Tanmayy-k/leave-management-system)**
 
 ---
 
-### 🚦 Helmet Violation Detection — Computer Vision System
+### 🚦 Smart Helmet Violation Detection — Computer Vision
 
-> Python · YOLOv5 · OpenCV · Deep Learning
+`Python` `YOLOv5` `OpenCV` `EasyOCR` `Flask`
 
-Computer vision system for automated helmet violation detection using deep learning and real-time object detection techniques.
+A computer vision-based system designed to detect helmet violations through object detection and image processing techniques.
 
 **[View Project →](https://github.com/Tanmayy-k/helmet-violation-detection)**
 
 ---
 
-## Tech Stack
+## Technical Skills
 
-**Languages**
-
-`Java` `Python` `SQL` `JavaScript` `C++`
-
-**AI / ML**
-
-`Scikit-Learn` `XGBoost` `Random Forest` `SHAP` `OpenCV` `TensorFlow` `Pandas` `NumPy` `NLP` `LLM APIs`
-
-**Data Analytics**
-
-`Power BI` `DAX` `MySQL` `Data Visualization` `EDA` `Feature Engineering`
-
-**Backend**
-
-`Spring Boot` `Spring Security` `Flask` `REST APIs` `JWT Authentication` `Spring Data JPA`
-
-**Frontend**
-
-`React` `Tailwind CSS` `Vite`
-
-**Cloud & Databases**
-
-`AWS` `PostgreSQL` `MySQL` `MongoDB` `Docker` `Git` `Postman`
+| Domain | Technologies |
+|---|---|
+| Programming | Python, Java, SQL, C++ |
+| Machine Learning | Scikit-learn, XGBoost, Random Forest, K-Means, CTGAN |
+| AI & Generative AI | NLP, RAG, LLM APIs, Gemini, SHAP |
+| Data Analytics | Pandas, NumPy, Power BI, Tableau, DAX |
+| Backend Development | Flask, Spring Boot, REST APIs, Spring Security |
+| Frontend Development | React, JavaScript, TypeScript, Tailwind CSS |
+| Databases & Tools | MySQL, PostgreSQL, SQLite, Git, GitHub, Postman |
 
 ---
 
-## Currently
+## Currently Exploring
 
-* 🔨 Building: AI-powered full-stack applications and intelligent data-driven systems
-* 📖 Learning: System Design · Docker · LLMs · RAG · MLOps
-* 🎯 Seeking: Software Engineering, AI/ML, and Data Analytics internship opportunities
-* 🏆 Recognition: COGNIX — VidyaDhara, AI-powered competency assessment & personalized learning platform
+- Advanced Machine Learning & Generative AI
+- Synthetic Data Generation and Evaluation
+- Retrieval-Augmented Generation (RAG)
+- Data Science and Predictive Analytics
+- Software Architecture and Backend Engineering
 
 ---
 
 <div align="center">
-<i>Open to Software Engineering, AI/ML, and Data Analytics internship opportunities.</i><br>
-<a href="https://www.linkedin.com/in/tanmay-kshirsagar-8188042b2/">Let's Connect on LinkedIn</a>
+
+**Open to Software Engineering | AI/ML Engineering | Data Analytics Opportunities**
+
+[Connect with me on LinkedIn](https://www.linkedin.com/in/tanmay-kshirsagar-8188042b2/)
+
 </div>
